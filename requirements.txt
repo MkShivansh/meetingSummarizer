@@ -1,3 +1,11 @@
+#for app interface
 streamlit
-openai
+
+#for loading api keys from .env safely
 python-dotenv
+
+#speech-to-text groq API for transcription
+groq
+
+#GOOGLE gemini API for meeting summarisation
+google-genai

@@ -1,25 +1,44 @@
-#virtual environment
+#Virtual environment
 .venv/
 
-#Environment variables/secrets
+
+#Environment variables and secrets
+# .env contains the actual API keys and must NEVER be pushed to GitHub.
 .env
 
-#python cache
+
+# Python cache / generated files
 __pycache__/
 *.py[cod]
+*.pyo
 
-#Editor files
+
+# Editor / IDE files
 .vscode/
 .idea/
 
-#OS files
+
+# Operating system files
 .DS_Store
 Thumbs.db
 
-#Local database
+
+# Local databases
+# SQLite databases are generated locally by the application. They should not be part of the GitHub repository.
 *.db
 *.sqlite
 *.sqlite3
 
-#Logs
+
+# Temporary meeting recordings
+# Audio files inside data/ are used for local testing. We keep the folder itself in Git using .gitkeep, but don't upload potentially large/private meeting recordings.
+data/*.mp3
+data/*.mp4
+data/*.m4a
+data/*.wav
+data/*.ogg
+data/*.webm
+
+
+# Logs
 *.log
