@@ -57,6 +57,8 @@ SQLite Database
      v
 Streamlit Interface
 
+## Demo Video
+	https://github.com/MkShivansh/meetingSummarizer/releases/tag/v1.0.0
 
 1. Audio Upload
 
