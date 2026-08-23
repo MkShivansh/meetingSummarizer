@@ -31,7 +31,7 @@ using SQLite and can be viewed later through the Meeting History section.
 
 The application follows this pipeline:
 
-```text
+
 Meeting Audio
      |
      v
